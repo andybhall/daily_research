@@ -212,6 +212,7 @@ arrival — do not surface it, do not re-litigate it.
 <!-- Found delta 2026-11-27 (frontier 1, AI-focus): 0 added (null day — 5th consecutive F1 null; AI-litigation genre most-logged; "AI on Trial" 500-case/39-jurisdiction DB is Streamlit-only/no open data; rest commercial/journal/vendor-scrape/already-rejected; Charlotin AI Discovery watch unchanged) -->
 <!-- Found delta 2026-11-30 (frontier 4, AI-focus): 0 added (null day — 6th consecutive F4 null; on-agenda platform objects logged; DSA Art-40 is gated researcher access; fresh policy objects [Conduct Atlas, HF policy matrix] are curated trackers duplicating the logged AUP find) -->
 <!-- Found delta 2026-12-01 (frontier 5, AI-focus): 0 added (null day — 4th consecutive F5 null; gov AI-chatbot-log corpus WATCH upgraded to GovChat/ICML-2026 [3,216 threads] but no verifiable open release; agency M-25-21 compliance plans dispersed PDFs) -->
+<!-- Found delta 2026-12-02 (frontier 6, AI-focus): 0 added (null day — 5th consecutive F6 null; hobbyist AI-political hoards logged; fresh candidates are LLM-bias-tracker mode collapse [Neural Net Neutrality/Trakkr/WaPo] + institutional deepfake DBs [PDID refresh]) -->
 
 ## Rejected
 
@@ -363,6 +364,7 @@ _Datasets considered and rejected, with reasons — so they are never re-litigat
 | HF ai-content-platform-policy-2026 (9-platform AI-content-policy matrix) + arXiv "Regulatory gray areas of LLM Terms" | https://huggingface.co/datasets/vincentcouey/ai-content-platform-policy-2026 | Small curated matrix of AI-training content-licensing policies across creator/marketplace platforms (off the political agenda) / constructed ToS analysis — not incidental political-information exhaust. |
 | DSA Article 40 vetted-researcher data access (Delegated Reg 2025/2050; DSA Data Access Portal) | https://algorithmic-transparency.ec.europa.eu/news/faqs-dsa-data-access-researchers-2025-07-03_en | Gated per-researcher mechanism for non-public platform data (exposure logs/moderation/recommendation metrics) via national coordinators — not an open dataset; the public DSA data is the logged statements-of-reasons DB (08-12). |
 | Federal agency AI compliance plans (OMB M-25-21; OPM/Treasury/NARA/HHS/Fed/GSA/EEOC/FTC/EPA) | https://www.gsa.gov/ai-strategies-and-compliance-plan | Posted as individual PDFs on each agency's own site — a dispersed build-it-yourself set, not a consolidated machine-readable deposit; adjacent to the logged Federal AI Use Case Inventory (08-13). |
+| LLM political-bias trackers redux (Neural Net Neutrality; Trakkr Bias Index, Zenodo; WaPo political-bias-llm-eval) | https://garvcodes.github.io/Neural-Net-Neutrality/index.html | Community/newsroom LLM political-bias/output-drift trackers — the saturated TrackingAI (08-24) / Rozado genre; a 4th/5th such tracker is mode collapse, not a fresh collector hoard. |
 
 <!-- Rejected delta 2026-08-08 (frontier 10): 11 added (sandboxed pass) + 8 added (open-egress re-run) -->
 <!-- Rejected delta 2026-08-09 (frontier 1): 6 added -->
@@ -447,6 +449,7 @@ _Datasets considered and rejected, with reasons — so they are never re-litigat
 <!-- Rejected delta 2026-11-27 (frontier 1): 2 added ("AI on Trial" 500-case/39-jurisdiction DB — Streamlit-only/no open data/curated/genre-logged; J.S. Held AI Disputes Monitor commercial dashboard + Mdpi 347-case journal analysis). "Visible to the Court"/gemmozero already rejected; Charlotin AI Discovery watch unchanged -->
 <!-- Rejected delta 2026-11-30 (frontier 4): 3 added (Conduct Atlas AI-platform ToS tracker overlaps AUP find; HF ai-content-policy matrix + arXiv LLM-terms off-agenda/constructed; DSA Art-40 gated access not open dataset) -->
 <!-- Rejected delta 2026-12-01 (frontier 5): 1 added (federal agency M-25-21 AI compliance plans — dispersed agency PDFs, not a consolidated dataset, adjacent to logged use-case inventory) + GovChat WATCH upgraded to ICML-2026 (release unconfirmed) -->
+<!-- Rejected delta 2026-12-02 (frontier 6): 1 added (LLM political-bias trackers redux — Neural Net Neutrality/Trakkr/WaPo, saturated TrackingAI/Rozado genre, mode collapse). Purdue DB = PDID refresh; Resemble/ICWSM commercial/academic -->
 
 ---
 
