@@ -214,6 +214,7 @@ arrival — do not surface it, do not re-litigate it.
 <!-- Found delta 2026-12-01 (frontier 5, AI-focus): 0 added (null day — 4th consecutive F5 null; gov AI-chatbot-log corpus WATCH upgraded to GovChat/ICML-2026 [3,216 threads] but no verifiable open release; agency M-25-21 compliance plans dispersed PDFs) -->
 <!-- Found delta 2026-12-02 (frontier 6, AI-focus): 0 added (null day — 5th consecutive F6 null; hobbyist AI-political hoards logged; fresh candidates are LLM-bias-tracker mode collapse [Neural Net Neutrality/Trakkr/WaPo] + institutional deepfake DBs [PDID refresh]) -->
 <!-- Found delta 2026-12-03 (frontier 7, AI-focus): 0 added (null day — 5th consecutive F7 null; new Australia DTA + Canada 409-system AI registers are the logged public-sector-register object [mode collapse]; India 2026 deepfake rules ship no dataset; EU AI Office register watch unchanged) -->
+<!-- Found delta 2026-12-04 (frontier 8, AI-focus): 0 added (null day — 4th consecutive F8 null; Berkeley "Negotiating Tech" inventory overlaps logged union-AI [08-26] + WageIndicator [10-05], tech-broad; workplace-AI disclosure registries still no data [watch unchanged, CA AB 1898 held in committee]) -->
 
 ## Rejected
 
@@ -368,6 +369,7 @@ _Datasets considered and rejected, with reasons — so they are never re-litigat
 | LLM political-bias trackers redux (Neural Net Neutrality; Trakkr Bias Index, Zenodo; WaPo political-bias-llm-eval) | https://garvcodes.github.io/Neural-Net-Neutrality/index.html | Community/newsroom LLM political-bias/output-drift trackers — the saturated TrackingAI (08-24) / Rozado genre; a 4th/5th such tracker is mode collapse, not a fresh collector hoard. |
 | Australia DTA AI-transparency-statements register + Canada government-wide AI Register (409 systems, 40+ institutions) | https://www.dta.gov.au/articles/new-central-register-ai-transparency-statements-commonwealth-entities | Genuinely new 2026 national public-sector AI registers, but the same register object-type already logged for NL/UK (08-25) and Canada AIA (09-14); adding a 6th/7th national register is mode collapse (cf. the France/Finland/Norway/Scotland reject). |
 | India MeitY/ECI 2026 AI-deepfake election rules (IT-Rules amendment; ECI labelling + 11,000+ takedowns) | https://www.businesstoday.in/technology/story/govt-tightens-rules-on-ai-generated-content-mandates-labels-and-faster-takedowns-515505-2026-02-10 | Regulation + aggregate enforcement counts, not an open dataset; ECI orders parties' synthetic-content records destroyed within 45 days of an election; India AI-in-elections already logged (2024 find). |
+| Berkeley Labor Center "Negotiating Tech" inventory (175+ US union tech-provision CBAs) | https://laborcenter.berkeley.edu/negotiating-tech/ | Curated inventory of US union contracts by workplace function (monitoring/HR/work-task) — tech-broad, AI only a subset; overlaps the logged US union-AI provisions find (08-26) + WageIndicator CBA DB (10-05); Berkeley Labor Center already in a prior algorithmic-management reject. |
 
 <!-- Rejected delta 2026-08-08 (frontier 10): 11 added (sandboxed pass) + 8 added (open-egress re-run) -->
 <!-- Rejected delta 2026-08-09 (frontier 1): 6 added -->
@@ -454,6 +456,7 @@ _Datasets considered and rejected, with reasons — so they are never re-litigat
 <!-- Rejected delta 2026-12-01 (frontier 5): 1 added (federal agency M-25-21 AI compliance plans — dispersed agency PDFs, not a consolidated dataset, adjacent to logged use-case inventory) + GovChat WATCH upgraded to ICML-2026 (release unconfirmed) -->
 <!-- Rejected delta 2026-12-02 (frontier 6): 1 added (LLM political-bias trackers redux — Neural Net Neutrality/Trakkr/WaPo, saturated TrackingAI/Rozado genre, mode collapse). Purdue DB = PDID refresh; Resemble/ICWSM commercial/academic -->
 <!-- Rejected delta 2026-12-03 (frontier 7): 2 added (Australia DTA + Canada 409-system AI registers — new but same public-sector-register object as NL/UK/Canada, mode collapse; India MeitY/ECI 2026 deepfake rules — regulation/aggregates, no open dataset, records destroyed in 45 days). EU AI Office register watch unchanged -->
+<!-- Rejected delta 2026-12-04 (frontier 8): 1 added (Berkeley "Negotiating Tech" 175+ US union tech-provision CBAs — curated, tech-broad, overlaps logged union-AI [08-26] + WageIndicator [10-05]). Workplace-AI disclosure-registry watch unchanged (CA AB 1898 held in committee) -->
 
 ---
 
