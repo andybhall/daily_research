@@ -215,6 +215,7 @@ arrival — do not surface it, do not re-litigate it.
 <!-- Found delta 2026-12-02 (frontier 6, AI-focus): 0 added (null day — 5th consecutive F6 null; hobbyist AI-political hoards logged; fresh candidates are LLM-bias-tracker mode collapse [Neural Net Neutrality/Trakkr/WaPo] + institutional deepfake DBs [PDID refresh]) -->
 <!-- Found delta 2026-12-03 (frontier 7, AI-focus): 0 added (null day — 5th consecutive F7 null; new Australia DTA + Canada 409-system AI registers are the logged public-sector-register object [mode collapse]; India 2026 deepfake rules ship no dataset; EU AI Office register watch unchanged) -->
 <!-- Found delta 2026-12-04 (frontier 8, AI-focus): 0 added (null day — 4th consecutive F8 null; Berkeley "Negotiating Tech" inventory overlaps logged union-AI [08-26] + WageIndicator [10-05], tech-broad; workplace-AI disclosure registries still no data [watch unchanged, CA AB 1898 held in committee]) -->
+<!-- Found delta 2026-12-07 (frontier 1, AI-focus): 0 added (null day — 6th consecutive F1 null; only growing AI-legal dataset is the logged Charlotin hallucination DB [~2,300 decisions, a refresh]; rest already-rejected [AI on Trial, Visible to the Court, gemmozero, Cambridge Law Corpus]) -->
 
 ## Rejected
 
@@ -457,6 +458,7 @@ _Datasets considered and rejected, with reasons — so they are never re-litigat
 <!-- Rejected delta 2026-12-02 (frontier 6): 1 added (LLM political-bias trackers redux — Neural Net Neutrality/Trakkr/WaPo, saturated TrackingAI/Rozado genre, mode collapse). Purdue DB = PDID refresh; Resemble/ICWSM commercial/academic -->
 <!-- Rejected delta 2026-12-03 (frontier 7): 2 added (Australia DTA + Canada 409-system AI registers — new but same public-sector-register object as NL/UK/Canada, mode collapse; India MeitY/ECI 2026 deepfake rules — regulation/aggregates, no open dataset, records destroyed in 45 days). EU AI Office register watch unchanged -->
 <!-- Rejected delta 2026-12-04 (frontier 8): 1 added (Berkeley "Negotiating Tech" 175+ US union tech-provision CBAs — curated, tech-broad, overlaps logged union-AI [08-26] + WageIndicator [10-05]). Workplace-AI disclosure-registry watch unchanged (CA AB 1898 held in committee) -->
+<!-- Rejected delta 2026-12-07 (frontier 1): 0 added (null day — all candidates collide with logged Found [Charlotin hallucination DB ~2,300, DAIL] or existing Reject [AI on Trial Streamlit-only, Visible to the Court, gemmozero, Cambridge Law Corpus]; yenklabs open-evidence-corpus off-object). Charlotin AI Discovery watch unchanged -->
 
 ---
 
