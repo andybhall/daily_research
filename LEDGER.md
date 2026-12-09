@@ -217,6 +217,7 @@ arrival — do not surface it, do not re-litigate it.
 <!-- Found delta 2026-12-04 (frontier 8, AI-focus): 0 added (null day — 4th consecutive F8 null; Berkeley "Negotiating Tech" inventory overlaps logged union-AI [08-26] + WageIndicator [10-05], tech-broad; workplace-AI disclosure registries still no data [watch unchanged, CA AB 1898 held in committee]) -->
 <!-- Found delta 2026-12-07 (frontier 1, AI-focus): 0 added (null day — 6th consecutive F1 null; only growing AI-legal dataset is the logged Charlotin hallucination DB [~2,300 decisions, a refresh]; rest already-rejected [AI on Trial, Visible to the Court, gemmozero, Cambridge Law Corpus]) -->
 <!-- Found delta 2026-12-08 (frontier 2, AI-focus): 0 added (null day — first F2 null since the 11-18 WB AI-procurement find; fresh AI-money is FEC/OpenSecrets repackaging [Citation Needed/Public Citizen/CLC], state lobbying build-it-yourself, data-center finance = logged Good Jobs First + commercial) -->
+<!-- Found delta 2026-12-09 (frontier 3, AI-focus): 0 added (null day — 7th consecutive F3 null; fresh work [arXiv 2611.11658] measures AI content in campaigns but releases no labeled corpus; rest commercial detector/synthetic/logged-rejects) -->
 
 ## Rejected
 
@@ -374,6 +375,7 @@ _Datasets considered and rejected, with reasons — so they are never re-litigat
 | Berkeley Labor Center "Negotiating Tech" inventory (175+ US union tech-provision CBAs) | https://laborcenter.berkeley.edu/negotiating-tech/ | Curated inventory of US union contracts by workplace function (monitoring/HR/work-task) — tech-broad, AI only a subset; overlaps the logged US union-AI provisions find (08-26) + WageIndicator CBA DB (10-05); Berkeley Labor Center already in a prior algorithmic-management reject. |
 | AI-industry political-money trackers (Citation Needed AI-influence $207M/851 recipients; Public Citizen "Generative Influence"; CLC AI case study) | https://influence.citationneeded.news/2026/ai/beneficiaries | Journalist/advocacy repackaging of FEC + Senate/House LDA + OpenSecrets data already logged (AI lobbying 08-20; Leading the Future super PAC 09-09) or rejected (AI-industry individual giving); not a deposited open dataset. |
 | State-level AI lobbying disclosures + data-center public-finance trackers (bhfs Data Center Friendliness Tracker) | https://www.bhfs.com/data-center-tracker/ | State AI lobbying has no centralized dataset (filed state-by-state, build-it-yourself); data-center finance's open data is the logged Good Jobs First subsidy tracker (08-17), the rest commercial/advocacy with an indirect AI nexus. |
+| "Measuring Generative AI Content in Political Campaigns" (arXiv 2611.11658; ~12,977 candidates' content 2023–2025 + ~2,076 emails) | https://arxiv.org/pdf/2611.11658 | Detection/measurement study of AI authorship in campaign emails/ads, built on the rejected Archive of Political Emails + candidate content; no AI-labeled corpus deposited — same genre as the logged AI-in-political-email reject (Garimella). |
 
 <!-- Rejected delta 2026-08-08 (frontier 10): 11 added (sandboxed pass) + 8 added (open-egress re-run) -->
 <!-- Rejected delta 2026-08-09 (frontier 1): 6 added -->
@@ -463,6 +465,7 @@ _Datasets considered and rejected, with reasons — so they are never re-litigat
 <!-- Rejected delta 2026-12-04 (frontier 8): 1 added (Berkeley "Negotiating Tech" 175+ US union tech-provision CBAs — curated, tech-broad, overlaps logged union-AI [08-26] + WageIndicator [10-05]). Workplace-AI disclosure-registry watch unchanged (CA AB 1898 held in committee) -->
 <!-- Rejected delta 2026-12-07 (frontier 1): 0 added (null day — all candidates collide with logged Found [Charlotin hallucination DB ~2,300, DAIL] or existing Reject [AI on Trial Streamlit-only, Visible to the Court, gemmozero, Cambridge Law Corpus]; yenklabs open-evidence-corpus off-object). Charlotin AI Discovery watch unchanged -->
 <!-- Rejected delta 2026-12-08 (frontier 2): 2 added (AI-industry political-money trackers Citation Needed/Public Citizen/CLC — FEC/OpenSecrets repackaging, claimed, logged LDA+Leading the Future; state AI lobbying + data-center finance bhfs tracker — build-it-yourself / commercial, open data = logged Good Jobs First) -->
+<!-- Rejected delta 2026-12-09 (frontier 3): 1 added (arXiv 2611.11658 "Measuring GenAI Content in Political Campaigns" — detection study over rejected Archive of Political Emails, no labeled corpus, logged AI-in-political-email genre). Resemble/Sophos/VoteGEO/Aptima/APA22 collide with existing rejects or commercial/synthetic/non-AI -->
 
 ---
 
