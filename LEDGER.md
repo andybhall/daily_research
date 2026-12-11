@@ -219,6 +219,7 @@ arrival — do not surface it, do not re-litigate it.
 <!-- Found delta 2026-12-08 (frontier 2, AI-focus): 0 added (null day — first F2 null since the 11-18 WB AI-procurement find; fresh AI-money is FEC/OpenSecrets repackaging [Citation Needed/Public Citizen/CLC], state lobbying build-it-yourself, data-center finance = logged Good Jobs First + commercial) -->
 <!-- Found delta 2026-12-09 (frontier 3, AI-focus): 0 added (null day — 7th consecutive F3 null; fresh work [arXiv 2611.11658] measures AI content in campaigns but releases no labeled corpus; rest commercial detector/synthetic/logged-rejects) -->
 <!-- Found delta 2026-12-10 (frontier 4, AI-focus): 0 added (null day — 7th consecutive F4 null; on-agenda platform objects logged; fresh material is commercial AI-search-citation products [5W 680M] + constructed citation audits [arXiv 2507.05301], off-agenda/logged-genre; rest logged/rejected) -->
+<!-- Found delta 2026-12-11 (frontier 5, AI-focus): 0 added (null day — 5th consecutive F5 null; GovChat corpus watch unchanged [ICML 2026, still no open release]; 2026 AI Use Case Inventory 3,611 cases = refresh of logged 08-13 inventory; no fresh rulemaking-comment corpus) -->
 
 ## Rejected
 
@@ -469,6 +470,7 @@ _Datasets considered and rejected, with reasons — so they are never re-litigat
 <!-- Rejected delta 2026-12-08 (frontier 2): 2 added (AI-industry political-money trackers Citation Needed/Public Citizen/CLC — FEC/OpenSecrets repackaging, claimed, logged LDA+Leading the Future; state AI lobbying + data-center finance bhfs tracker — build-it-yourself / commercial, open data = logged Good Jobs First) -->
 <!-- Rejected delta 2026-12-09 (frontier 3): 1 added (arXiv 2611.11658 "Measuring GenAI Content in Political Campaigns" — detection study over rejected Archive of Political Emails, no labeled corpus, logged AI-in-political-email genre). Resemble/Sophos/VoteGEO/Aptima/APA22 collide with existing rejects or commercial/synthetic/non-AI -->
 <!-- Rejected delta 2026-12-10 (frontier 4): 1 added (AI-search-engine citation products 5W/BrightEdge/Stacker + arXiv 2507.05301 news-citation audit — commercial SEO/off-agenda / constructed AI-answer audit, logged 08-21 genre). Mendeley/Resemble/OpenAI/training-data collide with existing rejects -->
+<!-- Rejected delta 2026-12-11 (frontier 5): 0 added (null day — GovChat watch unchanged [ICML 2026, no open release]; AI Use Case Inventory 2026 [3,611 cases] = refresh of logged 08-13 find; GAO report = oversight analysis; regulations.gov AI comments logged 10-02) -->
 
 ---
 
