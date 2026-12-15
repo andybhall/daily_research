@@ -221,6 +221,7 @@ arrival — do not surface it, do not re-litigate it.
 <!-- Found delta 2026-12-10 (frontier 4, AI-focus): 0 added (null day — 7th consecutive F4 null; on-agenda platform objects logged; fresh material is commercial AI-search-citation products [5W 680M] + constructed citation audits [arXiv 2507.05301], off-agenda/logged-genre; rest logged/rejected) -->
 <!-- Found delta 2026-12-11 (frontier 5, AI-focus): 0 added (null day — 5th consecutive F5 null; GovChat corpus watch unchanged [ICML 2026, still no open release]; 2026 AI Use Case Inventory 3,611 cases = refresh of logged 08-13 inventory; no fresh rulemaking-comment corpus) -->
 <!-- Found delta 2026-12-14 (frontier 8, AI-focus): 0 added (null day — 5th consecutive F8 null; Meo warn-layoff-atlas = general WARN data + imputed AI-score overlay, economic/off-agenda/genre-logged; workplace-AI registry + CA SB 951 watches unchanged) -->
+<!-- Found delta 2026-12-15 (frontier 9, AI-focus): 0 added (null day — 6th consecutive F9 null; 2026 proxy-season AI proposals = refresh of logged AI-resolutions 08-17 + board-oversight 09-16; crypto leg = off-agenda AI forecasting/trading benchmarks + logged Polymarket/market-actor genre) -->
 
 ## Rejected
 
@@ -381,6 +382,7 @@ _Datasets considered and rejected, with reasons — so they are never re-litigat
 | "Measuring Generative AI Content in Political Campaigns" (arXiv 2611.11658; ~12,977 candidates' content 2023–2025 + ~2,076 emails) | https://arxiv.org/pdf/2611.11658 | Detection/measurement study of AI authorship in campaign emails/ads, built on the rejected Archive of Political Emails + candidate content; no AI-labeled corpus deposited — same genre as the logged AI-in-political-email reject (Garimella). |
 | AI-search-engine citation products + audits (5W Citation Source Index 680M; BrightEdge/Stacker/Yext/Tinuiti; arXiv 2507.05301 News Source Citing Patterns, 366k citations) | https://www.5wpr.com/research/citation-source-audit-q1-2026/5W_Citation_Source_Audit_Q1_2026.pdf | Commercial SEO/brand-visibility products (not open datasets, off political agenda) / constructed AI-answer audits in the logged AI-election-audit genre (08-21) + VoteGEO-adjacent; no open on-agenda political-citation deposit. |
 | Meo Advisors "warn-layoff-atlas" (HF, 12.6k layoff records 2016–2026 + imputed ai_score) | https://huggingface.co/datasets/Meo-Advisors/warn-layoff-atlas | General state-WARN layoff data with a constructed AI-exposure overlay (only an imputed `ai_score`, no explicit AI-attribution field); economic labor-market object (off the political agenda, cf. Lightcast reject); AI-layoffs genre logged (Challenger/DisplaceIndex); WARN carries no real AI attribution (NY zero-AI finding); unstated provenance + data-quality issues. |
+| AI-in-prediction-market benchmarks/studies (Foresight Arena on-chain AI-forecasting benchmark arXiv 2605.00420; Polymarket 700k-market dataset arXiv 2604.20421; autonomous-LLM-agents-on-Polymarket) | https://arxiv.org/html/2605.00420v1 | Off-agenda AI-capability/trading objects (AI forecasting/trading benchmarks) or human-market data on the logged Polymarket seed; the AI-agent-as-market-actor genre is logged (08-27) + the AI-agents-trading-prediction-markets reject. Not on-agenda political governance data. |
 
 <!-- Rejected delta 2026-08-08 (frontier 10): 11 added (sandboxed pass) + 8 added (open-egress re-run) -->
 <!-- Rejected delta 2026-08-09 (frontier 1): 6 added -->
@@ -474,6 +476,7 @@ _Datasets considered and rejected, with reasons — so they are never re-litigat
 <!-- Rejected delta 2026-12-10 (frontier 4): 1 added (AI-search-engine citation products 5W/BrightEdge/Stacker + arXiv 2507.05301 news-citation audit — commercial SEO/off-agenda / constructed AI-answer audit, logged 08-21 genre). Mendeley/Resemble/OpenAI/training-data collide with existing rejects -->
 <!-- Rejected delta 2026-12-11 (frontier 5): 0 added (null day — GovChat watch unchanged [ICML 2026, no open release]; AI Use Case Inventory 2026 [3,611 cases] = refresh of logged 08-13 find; GAO report = oversight analysis; regulations.gov AI comments logged 10-02) -->
 <!-- Rejected delta 2026-12-14 (frontier 8): 1 added (Meo warn-layoff-atlas — general WARN layoff data + imputed ai_score overlay, economic/off-agenda, AI-layoffs genre logged, WARN no real AI attribution). Workplace-AI registry + CA SB 951 watches unchanged -->
+<!-- Rejected delta 2026-12-15 (frontier 9): 1 added (AI-in-prediction-market benchmarks/studies Foresight Arena/Polymarket dataset/autonomous-LLM-agents — off-agenda AI forecasting/trading or logged Polymarket+market-actor genre). 2026 proxy-season AI proposals = refresh of logged 08-17 + 09-16 finds -->
 
 ---
 
