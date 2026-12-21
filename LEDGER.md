@@ -225,6 +225,7 @@ arrival — do not surface it, do not re-litigate it.
 <!-- Found delta 2026-12-16 (frontier 10, AI-focus): 0 added (null day — 4th F10 null; @grokSet [1M+ human-Grok interactions on X] is a strong WATCH but not openly usable [ID file not locatable, paid rehydration, no license, no probe]; rest constructed audits/logged) -->
 <!-- Found delta 2026-12-17 (frontier 1, AI-focus): 0 added (null day — 7th consecutive F1 null; fresh Mendeley Chinese AI-harm judgments dataset = 25 coded cases, supplementary data for one article [claimed], not panel-able; rest logged/rejected) -->
 <!-- Found delta 2026-12-18 (frontier 2, AI-focus): 0 added (null day — 2nd F2 null since 11-18 find; federal AI/chip equity stakes = announced deals/no dataset/industrial-policy; data-center lobbying = subset of logged LDA find 08-20) -->
+<!-- Found delta 2026-12-21 (frontier 5, AI-focus): 0 added (null day — 6th consecutive F5 null; GovChat corpus watch unchanged [still no open release]; AI-FOIA requests pending, HHS Radical-Transparency portal off-object, House AI hearings = logged 09-02) -->
 
 ## Rejected
 
@@ -487,6 +488,7 @@ _Datasets considered and rejected, with reasons — so they are never re-litigat
 <!-- Rejected delta 2026-12-16 (frontier 10): 1 added WATCH (@grokSet 1M+ human-Grok interactions on X — real-world/on-agenda/distinct from 09-17 but not openly usable: ID file not locatable, paid twitterapi.io rehydration, no license, no probe). AI Forensics/conspiracy-dialogue/misinfo-detection/AI Pandering = constructed/logged -->
 <!-- Rejected delta 2026-12-17 (frontier 1): 1 added (Chinese Courts AI-harm coded judgments Mendeley 84fggn5nk4 — novel non-US angle but 25 coded cases, supplementary data for one article/claimed, not panel-able; revisit if it grows). Visible to the Court / AI on Trial / DAIL / Charlotin / Algorithmic Contestability already logged/rejected -->
 <!-- Rejected delta 2026-12-18 (frontier 2): 2 added (US government AI/chip equity stakes — announced deals/no open dataset/industrial-policy nexus, adjacent to Gulf-SWF reject; AI data-center lobbying/federal-support trackers — subset of logged LDA find 08-20 / advocacy, indirect nexus). gemmozero/Public Citizen already rejected -->
+<!-- Rejected delta 2026-12-21 (frontier 5): 0 added (null day — GovChat watch unchanged [no open release]; AI-FOIA requests pending/not a corpus; HHS Radical-Transparency portal off-object [AI-processes-FOIA]; House AI hearings = logged 09-02; HF gao-reports empty) -->
 
 ---
 
