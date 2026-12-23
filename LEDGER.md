@@ -227,6 +227,7 @@ arrival — do not surface it, do not re-litigate it.
 <!-- Found delta 2026-12-18 (frontier 2, AI-focus): 0 added (null day — 2nd F2 null since 11-18 find; federal AI/chip equity stakes = announced deals/no dataset/industrial-policy; data-center lobbying = subset of logged LDA find 08-20) -->
 <!-- Found delta 2026-12-21 (frontier 5, AI-focus): 0 added (null day — 6th consecutive F5 null; GovChat corpus watch unchanged [still no open release]; AI-FOIA requests pending, HHS Radical-Transparency portal off-object, House AI hearings = logged 09-02) -->
 <!-- Found delta 2026-12-22 (frontier 6, AI-focus): 0 added (null day — 6th consecutive F6 null; fresh LLM-bias evals [Anthropic/Promptfoo/Rozado] = TrackingAI/Rozado mode collapse [logged/rejected]; GRAIL/Purdue = logged PDID + refresh; no individual-collector hoard) -->
+<!-- Found delta 2026-12-23 (frontier 7, AI-focus): 0 added (null day — 6th consecutive F7 null; EU AI Office Art-73 incident register still not public [watch unchanged]; AI Forensics EU-chatbot audit constructed/logged-genre; Rajasthan record a journal article; Brennan/ISD US-focused) -->
 
 ## Rejected
 
@@ -491,6 +492,7 @@ _Datasets considered and rejected, with reasons — so they are never re-litigat
 <!-- Rejected delta 2026-12-18 (frontier 2): 2 added (US government AI/chip equity stakes — announced deals/no open dataset/industrial-policy nexus, adjacent to Gulf-SWF reject; AI data-center lobbying/federal-support trackers — subset of logged LDA find 08-20 / advocacy, indirect nexus). gemmozero/Public Citizen already rejected -->
 <!-- Rejected delta 2026-12-21 (frontier 5): 0 added (null day — GovChat watch unchanged [no open release]; AI-FOIA requests pending/not a corpus; HHS Radical-Transparency portal off-object [AI-processes-FOIA]; House AI hearings = logged 09-02; HF gao-reports empty) -->
 <!-- Rejected delta 2026-12-22 (frontier 6): 0 added (null day — Anthropic/Promptfoo/Rozado bias evals = logged TrackingAI/Rozado + "bias-trackers redux" reject 12-02; GRAIL/Purdue = logged PDID + refresh; Synthetic-Politics/art/museum already rejected/non-datasets) -->
+<!-- Rejected delta 2026-12-23 (frontier 7): 0 added (null day — EU AI Office Art-73 incident register watch unchanged [no public register]; AI Forensics EU-chatbot audit constructed/logged genre 08-21; Rajasthan Zenodo = journal article; Brennan/ISD US-focused constructed audits) -->
 
 ---
 
