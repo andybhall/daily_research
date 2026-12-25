@@ -229,6 +229,7 @@ arrival — do not surface it, do not re-litigate it.
 <!-- Found delta 2026-12-22 (frontier 6, AI-focus): 0 added (null day — 6th consecutive F6 null; fresh LLM-bias evals [Anthropic/Promptfoo/Rozado] = TrackingAI/Rozado mode collapse [logged/rejected]; GRAIL/Purdue = logged PDID + refresh; no individual-collector hoard) -->
 <!-- Found delta 2026-12-23 (frontier 7, AI-focus): 0 added (null day — 6th consecutive F7 null; EU AI Office Art-73 incident register still not public [watch unchanged]; AI Forensics EU-chatbot audit constructed/logged-genre; Rajasthan record a journal article; Brennan/ISD US-focused) -->
 <!-- Found delta 2026-12-24 (frontier 8, AI-focus): 0 added (null day — 6th consecutive F8 null; fresh JRC AIM-WORK + Eurofound-ELA algorithmic-management datasets are stated-preference worker surveys [not exhaust]; registry + CA SB 951 watches unchanged) -->
+<!-- Found delta 2026-12-25 (frontier 9, AI-focus): 0 added (null day — 7th consecutive F9 null; fresh large DAO-governance datasets [MSR-2026 85K/66M votes, Mendeley h8fmc8w45s] are human voting, no AI nexus [rule 6]; DAO-AI = logged reject; proxy AI data = 12-15 refresh) -->
 
 ## Rejected
 
@@ -496,6 +497,7 @@ _Datasets considered and rejected, with reasons — so they are never re-litigat
 <!-- Rejected delta 2026-12-22 (frontier 6): 0 added (null day — Anthropic/Promptfoo/Rozado bias evals = logged TrackingAI/Rozado + "bias-trackers redux" reject 12-02; GRAIL/Purdue = logged PDID + refresh; Synthetic-Politics/art/museum already rejected/non-datasets) -->
 <!-- Rejected delta 2026-12-23 (frontier 7): 0 added (null day — EU AI Office Art-73 incident register watch unchanged [no public register]; AI Forensics EU-chatbot audit constructed/logged genre 08-21; Rajasthan Zenodo = journal article; Brennan/ISD US-focused constructed audits) -->
 <!-- Rejected delta 2026-12-24 (frontier 8): 1 added (JRC AIM-WORK + Eurofound-ELA EU algorithmic-management datasets — stated-preference worker surveys, constructed/claimed working-paper replication, not exhaust; EU not US-labor core). Equitable Growth/ILO/Oxford = analyses/toolkits; registry + CA SB 951 watches unchanged -->
+<!-- Rejected delta 2026-12-25 (frontier 9): 0 added (null day — fresh DAO-governance datasets MSR-2026/Mendeley h8fmc8w45s = human voting, no AI nexus [rule 6, Snapshot/Tally seed genre]; DAO-AI logged reject 11-25; proxy AI data = 12-15 refresh) -->
 
 ---
 
